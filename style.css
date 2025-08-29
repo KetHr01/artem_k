@@ -1,0 +1,110 @@
+nav a{
+    color: white;
+font-size: 20px;
+text-decoration: none;
+border: 2px solid white;
+margin:20px ;
+padding: 5px;
+border-radius: 10px;
+}
+a:hover{
+    color:red;
+    background-color:rgb(166, 255, 0) ;
+}
+ nav{
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(75, 75, 212);
+    border-radius: 15px;
+}
+body{
+    background-color: lightblue;
+}
+main h1{
+    text-align: center;
+    font-size: 35px;
+    color: darkblue;
+    font-family: cursive;
+}
+main img{
+width: 100%;
+}
+h2{
+color: yellow;
+font-size: 30px; 
+font-family: cursive;
+}
+p{
+    color: rgb(9, 12, 182);
+    font-size: 22px;
+}
+
+main h3{
+color: yellow;
+font-size: 30px; 
+font-family: cursive;
+}
+img:hover{
+opacity: 1;
+}
+
+.catalog a {
+    text-decoration: none;
+    color: black;
+    border-bottom: 1px dotted black;
+    font-size: 20px;
+}
+.c{
+    display: flex;
+    justify-content: space-around;
+    background-color: lightblue;
+    border-radius: 10px;
+    color: black;
+    flex-wrap: wrap;
+    
+}
+.product{
+    width: 150px;
+    text-align: center;
+    padding: 10px;
+    border: 5px double orange;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    background-color: bisque;
+    color: black;
+    
+}
+.product:hover{
+    width: 180px;
+    text-align: center;
+    padding: 10px;
+    border: 5px double orange;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    background-color: bisque;
+    color: black;
+}
+ main h4{
+ font-size: 30px;
+ text-align: center;
+ color: brown;
+ font-family: cursive;
+ }
+
+footer {
+    background-color: rgb(250, 225, 0);
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 15px;
+  margin-top: 40px;
+}
+table{
+font-size: 20px;
+background-color:yellow;
+text-align: center;
+border-radius: 15px;
+}
+
+td{
+    border: 1px solid red;
+}
